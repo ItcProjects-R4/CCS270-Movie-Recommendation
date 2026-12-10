@@ -1,0 +1,39 @@
+=== CCS270 Movie Recommendation - Automated Test Suite ===
+
+--- Mandatory cases ---
+PASS  01 One matching tag (Romance)                                 
+PASS  02 Multiple matching tags (Action, Science Fiction)           
+PASS  03 No matching movies (unknown tag)                           
+PASS  04 Empty user input (empty list)                              
+PASS  05 Duplicate user tags counted once                           
+PASS  06 Upper/lower case tags                                      
+PASS  07 Leading/trailing spaces                                    
+PASS  08a Invalid tags: null / blank / empty mixed with valid       
+PASS  08b Invalid tags only (all null/blank)                        
+PASS  08c Null query list                                           
+PASS  09 Equal scores -> alphabetical tie-break                     
+PASS  10a Empty movie collection                                    
+PASS  10b Null movie list / null movie objects                      
+
+--- Scoring, ranking and boundary checks ---
+PASS  11 Project-spec example (A=2, B=1, C excluded)                
+PASS  12 Query contains every tag a movie has (max score)           
+PASS  13 Movie with duplicate tags counts each tag once             
+PASS  14 Movie with no tags is excluded                             
+PASS  15 Inner multiple spaces normalized                           
+PASS  16 Query of 1 tag matched by ALL movies (tie everywhere)      
+PASS  17 Same title, different tags - deterministic order           
+PASS  17b Same-title movies ordered identically by both             
+PASS  18 Movie constructor handles null title / null tags           
+PASS  19 Ranking descending and no zero-score entry                 
+PASS  20 Index statistics (10 tags, 30 postings for 15 movies)      
+PASS  21 Main.parseTags splits/cleans console input                 
+PASS  22 Scores and result counts match independent oracle          
+PASS  22b rankCandidates itself excludes zero-score movies          
+
+--- Randomized equivalence (Direct Scan vs Inverted Index) ---
+PASS  23 500 random datasets/queries: both algorithms identical and size matches oracle
+
+==========================================
+TOTAL checks: 28   PASSED: 28   FAILED: 0
+RESULT: ALL TESTS PASSED
