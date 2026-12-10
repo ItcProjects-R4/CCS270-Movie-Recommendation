@@ -31,9 +31,5 @@ PASS  21 Main.parseTags splits/cleans console input
 PASS  22 Scores and result counts match independent oracle          
 PASS  22b rankCandidates itself excludes zero-score movies          
 
---- Randomized equivalence (Direct Scan vs Inverted Index) ---
 PASS  23 500 random datasets/queries: both algorithms identical and size matches oracle
 
-==========================================
-TOTAL checks: 28   PASSED: 28   FAILED: 0
-RESULT: ALL TESTS PASSED
